@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yesterday You Said Tomorrow</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background: white;
+  color: #171717;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+h1 {
+  font-size: clamp(28px, 6vw, 48px);
+  text-align: center;
+  font-weight: 600;
+}
+footer {
+  position: absolute;
+  bottom: 25px;
+  color: #888;
+  font-size: 11px;
+}
+</style>
+</head>
+<body>
+<h1>Yesterday you said Tomorrow</h1>
+<footer>Abdullayev Asadbek</footer>
+</body>
+</html>
